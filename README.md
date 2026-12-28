@@ -29,7 +29,7 @@ The form allows parents and guardians to provide student information, select a p
 - Using CSS pseudo-classes such as :checked, :not(), and :hover.
 
 ## Live Demo
-[View Live Demo](https://ibrahimyetunde240-lab.github.io/fcc-parent-teacher-conference-form/)
+[View Parent-Teacher Conference Form](https://ibrahimyetunde240-lab.github.io/fcc-parent-teacher-conference-form/)
 
 ## Source
 [freeCodeCamp](https://www.freecodecamp.org/)
